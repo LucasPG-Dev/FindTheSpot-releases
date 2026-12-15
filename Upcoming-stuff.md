@@ -21,4 +21,6 @@
 - Hosts can start matches from the phone.
 - (This update has to go out at the same time as the gambling mod update) The variable that holds player REP is changing from int to long, so people wont go into negative numbers after getting 2.1B+ REP (type of greed they talk abt in the bible).
 
+### Website revamp!!!
+
 ### Working on a **Communnity pack system** 🐵
